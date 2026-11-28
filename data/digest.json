@@ -1,32 +1,32 @@
 {
-  "generated": "2026-11-27T21:48:24Z",
+  "generated": "2026-11-28T20:44:46Z",
   "period_days": 90,
-  "new": [
+  "new": [],
+  "updated": [
     {
-      "id": "ss-fca56822c2f00dce4104",
-      "title": "Deficits in enforcement: evaluating the efficacy and implementation of Ethiopia’s current legal responses to human trafficking",
+      "id": "pubmed-39720572",
+      "title": "Laypersons' Recognition of and Attribution of Blame in Situations Involving Domestic Minor Sex Trafficking",
       "type": "research",
-      "source": "Semantic Scholar",
-      "date": "2026-11-25",
+      "source": "PubMed",
+      "date": "2024-06-18",
       "status": "Published",
-      "summary": "Deficits in enforcement: evaluating the efficacy and implementation of Ethiopia’s current legal responses to human trafficking",
-      "url": "https://doi.org/10.1007/s43545-026-01987-4",
-      "identifier": "DOI: 10.1007/s43545-026-01987-4",
+      "summary": "Successful identification of domestic minor sex trafficking (DMST) remains challenging. Laypersons could play a significant role in identifying victims, but only if laypersons recognize trafficking si",
+      "url": "https://doi.org/10.1080/1068316x.2022.2139377",
+      "identifier": "PMID: 39720572 | DOI: 10.1080/1068316x.2022.2139377",
       "trafficking_types": [
-        "sex",
-        "labor"
+        "sex"
       ],
       "keywords": [
-        "human trafficking",
+        "sex trafficking",
         "trafficking"
-      ]
+      ],
+      "update_summary": "Updated"
     }
   ],
-  "updated": [],
   "counts": {
     "new_legislation": 0,
-    "new_research": 1,
+    "new_research": 0,
     "updated_legislation": 0,
-    "updated_research": 0
+    "updated_research": 1
   }
 }

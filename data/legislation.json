@@ -1,5 +1,41 @@
 [
   {
+    "id": "fr-2026-24498",
+    "type": "regulatory",
+    "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+    "identifier": "2026-24498",
+    "status": "Active",
+    "jurisdiction": "federal",
+    "trafficking_types": [
+      "sex",
+      "labor"
+    ],
+    "introduced": "2026-12-02",
+    "latest_action_date": "2026-12-02",
+    "latest_action": "Presidential Document published in Federal Register",
+    "sponsor": "Executive Office of the President",
+    "cosponsors": 0,
+    "cosponsor_list": [],
+    "committee": "N/A",
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+    "summary": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+    "description": "",
+    "keywords": [
+      "trafficking"
+    ],
+    "companies": [],
+    "source": "Federal Register",
+    "upcoming": [],
+    "updates": [
+      {
+        "date": "2026-12-02",
+        "event": "Presidential Document published: Presidential Determination With Respect to the Efforts of Foreign Governments Re",
+        "actor": "Executive Office of the President",
+        "source_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking"
+      }
+    ]
+  },
+  {
     "id": "fr-2026-23370",
     "type": "regulatory",
     "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",

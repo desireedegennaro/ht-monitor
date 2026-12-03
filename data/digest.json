@@ -1,29 +1,10 @@
 {
-  "generated": "2026-12-02T11:32:02Z",
+  "generated": "2026-12-03T15:28:44Z",
   "period_days": 90,
-  "new": [
-    {
-      "id": "fr-2026-24498",
-      "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
-      "type": "regulatory",
-      "source": "Federal Register",
-      "date": "2026-12-02",
-      "status": "Active",
-      "summary": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
-      "identifier": "2026-24498",
-      "trafficking_types": [
-        "sex",
-        "labor"
-      ],
-      "keywords": [
-        "trafficking"
-      ]
-    }
-  ],
+  "new": [],
   "updated": [],
   "counts": {
-    "new_legislation": 1,
+    "new_legislation": 0,
     "new_research": 0,
     "updated_legislation": 0,
     "updated_research": 0

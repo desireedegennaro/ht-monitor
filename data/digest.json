@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-11T06:20:56Z",
+  "generated": "2026-12-12T06:20:43Z",
   "period_days": 90,
-  "new": [],
+  "new": [
+    {
+      "id": "fr-2026-25225",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "type": "regulatory",
+      "source": "Federal Register",
+      "date": "2026-12-11",
+      "status": "Active — Final Rule",
+      "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) reg",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "identifier": "2026-25225",
+      "trafficking_types": [
+        "sex",
+        "labor"
+      ],
+      "keywords": [
+        "T visa"
+      ]
+    }
+  ],
   "updated": [
     {
       "id": "pubmed-39720572",
@@ -21,31 +40,12 @@
         "trafficking"
       ],
       "update_summary": "Updated"
-    },
-    {
-      "id": "pubmed-37780117",
-      "title": "Rights, not rescue: trafficking (in)securities at the sport mega-event",
-      "type": "research",
-      "source": "PubMed",
-      "date": "2023-06-18",
-      "status": "Published",
-      "summary": "We examine the impact of fantasies used in the redevelopment of sport mega-event cities on host communities; particularly as related to the male-dominated FIFA World Cup and forced prostitution. We st",
-      "url": "https://doi.org/10.3389/fspor.2023.1207595",
-      "identifier": "PMID: 37780117 | DOI: 10.3389/fspor.2023.1207595",
-      "trafficking_types": [
-        "sex"
-      ],
-      "keywords": [
-        "exploitation",
-        "trafficking"
-      ],
-      "update_summary": "Updated"
     }
   ],
   "counts": {
-    "new_legislation": 0,
+    "new_legislation": 1,
     "new_research": 0,
     "updated_legislation": 0,
-    "updated_research": 2
+    "updated_research": 1
   }
 }

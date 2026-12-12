@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-11T06:20:56Z",
-  "last_fetched_congress": "2026-12-11T06:20:56Z",
-  "last_fetched_federal_register": "2026-12-11T06:20:56Z",
-  "last_fetched_overton": "2026-12-11T06:20:56Z",
+  "last_updated": "2026-12-12T06:20:43Z",
+  "last_fetched_congress": "2026-12-12T06:20:43Z",
+  "last_fetched_federal_register": "2026-12-12T06:20:43Z",
+  "last_fetched_overton": "2026-12-12T06:20:43Z",
   "counts": {
     "legislation": 85,
-    "regulatory": 43,
+    "regulatory": 44,
     "lawsuit": 40,
     "research": 232
   },
@@ -19,7 +19,7 @@
     "DOJ",
     "State Legislatures"
   ],
-  "last_fetched_pubmed": "2026-12-11T06:20:56Z",
-  "last_fetched_semantic_scholar": "2026-12-11T06:20:56Z",
-  "last_fetched_government_rss": "2026-12-11T06:20:56Z"
+  "last_fetched_pubmed": "2026-12-12T06:20:43Z",
+  "last_fetched_semantic_scholar": "2026-12-12T06:20:43Z",
+  "last_fetched_government_rss": "2026-12-12T06:20:43Z"
 }

@@ -1,37 +1,56 @@
 {
-  "generated": "2026-12-12T06:20:43Z",
+  "generated": "2026-12-13T05:04:08Z",
   "period_days": 90,
-  "new": [
-    {
-      "id": "fr-2026-25225",
-      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-      "type": "regulatory",
-      "source": "Federal Register",
-      "date": "2026-12-11",
-      "status": "Active — Final Rule",
-      "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) reg",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
-      "identifier": "2026-25225",
-      "trafficking_types": [
-        "sex",
-        "labor"
-      ],
-      "keywords": [
-        "T visa"
-      ]
-    }
-  ],
+  "new": [],
   "updated": [
     {
-      "id": "pubmed-39720572",
-      "title": "Laypersons' Recognition of and Attribution of Blame in Situations Involving Domestic Minor Sex Trafficking",
+      "id": "pubmed-42984743",
+      "title": "Commercial sexual exploitation exposure, food insecurity, and help-seeking attitudes in high school youth",
       "type": "research",
       "source": "PubMed",
-      "date": "2024-06-18",
+      "date": "2026-11-06",
       "status": "Published",
-      "summary": "Successful identification of domestic minor sex trafficking (DMST) remains challenging. Laypersons could play a significant role in identifying victims, but only if laypersons recognize trafficking si",
-      "url": "https://doi.org/10.1080/1068316x.2022.2139377",
-      "identifier": "PMID: 39720572 | DOI: 10.1080/1068316x.2022.2139377",
+      "summary": "Commercial sexual exploitation exposure, food insecurity, and help-seeking attitudes in high school youth",
+      "url": "https://doi.org/10.3389/fpsyt.2026.1901555",
+      "identifier": "PMID: 42984743 | DOI: 10.3389/fpsyt.2026.1901555",
+      "trafficking_types": [
+        "sex"
+      ],
+      "keywords": [
+        "exploitation",
+        "commercial sexual exploitation"
+      ],
+      "update_summary": "Updated"
+    },
+    {
+      "id": "pubmed-42896497",
+      "title": "From exploitation to emergency room: Health care discrimination, utilization, and health outcomes among youth who experienced commercial sexual exploitation",
+      "type": "research",
+      "source": "PubMed",
+      "date": "2026-10-10",
+      "status": "Published",
+      "summary": "From exploitation to emergency room: Health care discrimination, utilization, and health outcomes among youth who experienced commercial sexual exploitation",
+      "url": "https://doi.org/10.1016/j.socscimed.2026.119930",
+      "identifier": "PMID: 42896497 | DOI: 10.1016/j.socscimed.2026.119930",
+      "trafficking_types": [
+        "sex"
+      ],
+      "keywords": [
+        "exploitation",
+        "commercial sexual exploitation"
+      ],
+      "update_summary": "Updated"
+    },
+    {
+      "id": "pubmed-42647548",
+      "title": "Prevalence and characteristics of sex trafficking among youth experiencing homelessness: A cross-sectional study",
+      "type": "research",
+      "source": "PubMed",
+      "date": "2026-08-29",
+      "status": "Published",
+      "summary": "Prevalence and characteristics of sex trafficking among youth experiencing homelessness: A cross-sectional study",
+      "url": "https://doi.org/10.1371/journal.pone.0357091",
+      "identifier": "PMID: 42647548 | DOI: 10.1371/journal.pone.0357091",
       "trafficking_types": [
         "sex"
       ],
@@ -40,12 +59,31 @@
         "trafficking"
       ],
       "update_summary": "Updated"
+    },
+    {
+      "id": "pubmed-41955821",
+      "title": "The role of parental consent: Implications for surveying minors who experience or are at risk for commercial sexual exploitation in the United States",
+      "type": "research",
+      "source": "PubMed",
+      "date": "2026-07-18",
+      "status": "Published",
+      "summary": "The role of parental consent: Implications for surveying minors who experience or are at risk for commercial sexual exploitation in the United States",
+      "url": "https://doi.org/10.1016/j.socscimed.2026.119243",
+      "identifier": "PMID: 41955821 | DOI: 10.1016/j.socscimed.2026.119243",
+      "trafficking_types": [
+        "sex"
+      ],
+      "keywords": [
+        "exploitation",
+        "commercial sexual exploitation"
+      ],
+      "update_summary": "Updated"
     }
   ],
   "counts": {
-    "new_legislation": 1,
+    "new_legislation": 0,
     "new_research": 0,
     "updated_legislation": 0,
-    "updated_research": 1
+    "updated_research": 4
   }
 }

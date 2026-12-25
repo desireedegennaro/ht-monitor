@@ -1,12 +1,51 @@
 {
-  "generated": "2026-12-24T19:24:30Z",
+  "generated": "2026-12-25T19:12:49Z",
   "period_days": 90,
   "new": [],
-  "updated": [],
+  "updated": [
+    {
+      "id": "pubmed-42984743",
+      "title": "Commercial sexual exploitation exposure, food insecurity, and help-seeking attitudes in high school youth",
+      "type": "research",
+      "source": "PubMed",
+      "date": "2026-11-06",
+      "status": "Published",
+      "summary": "Commercial sexual exploitation exposure, food insecurity, and help-seeking attitudes in high school youth",
+      "url": "https://doi.org/10.3389/fpsyt.2026.1901555",
+      "identifier": "PMID: 42984743 | DOI: 10.3389/fpsyt.2026.1901555",
+      "trafficking_types": [
+        "sex"
+      ],
+      "keywords": [
+        "exploitation",
+        "commercial sexual exploitation"
+      ],
+      "update_summary": "Updated"
+    },
+    {
+      "id": "pubmed-42647548",
+      "title": "Prevalence and characteristics of sex trafficking among youth experiencing homelessness: A cross-sectional study",
+      "type": "research",
+      "source": "PubMed",
+      "date": "2026-08-29",
+      "status": "Published",
+      "summary": "Prevalence and characteristics of sex trafficking among youth experiencing homelessness: A cross-sectional study",
+      "url": "https://doi.org/10.1371/journal.pone.0357091",
+      "identifier": "PMID: 42647548 | DOI: 10.1371/journal.pone.0357091",
+      "trafficking_types": [
+        "sex"
+      ],
+      "keywords": [
+        "sex trafficking",
+        "trafficking"
+      ],
+      "update_summary": "Updated"
+    }
+  ],
   "counts": {
     "new_legislation": 0,
     "new_research": 0,
     "updated_legislation": 0,
-    "updated_research": 0
+    "updated_research": 2
   }
 }
